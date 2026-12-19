@@ -1,0 +1,76 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local model weights and caches
+models/
+.cache/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+
+# Backup files and directories
+backup_gpu_version/
+*_backup.py
+*_backup.html
+*.bak
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# Precompiled inference engine binaries
+inference_engine/*.exe
+inference_engine/*.dll
+inference_engine/*.pdb
+
+# Original frontend development snapshot
+frontend/Global-Engineering-Team-2-Front-End-main/
+
+
+# Downloaded educational textbooks
+knowledge_base/raw/
+
+# Generated knowledge base artifacts
+knowledge_base/processed/
+knowledge_base/embeddings/
+knowledge_base/index/
+knowledge_base/v2/
+
+# Generated numerical data and vector indexes
+*.npy
+*.npz
+*.faiss
+
+
+# Local development environment snapshot
+requirements_full.txt

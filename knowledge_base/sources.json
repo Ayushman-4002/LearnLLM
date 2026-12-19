@@ -1,0 +1,20 @@
+{
+    "biology_2e.pdf": {
+        "title": "Biology 2e",
+        "subject": "Biology",
+        "publisher": "OpenStax",
+        "copyright": "2026 Rice University",
+        "license": "CC BY-NC-SA 4.0",
+        "url": "https://openstax.org/details/books/biology-2e",
+        "attribution": "Access for free at openstax.org."
+    },
+    "college_physics_2e.pdf": {
+        "title": "College Physics 2e",
+        "subject": "Physics",
+        "publisher": "OpenStax",
+        "copyright": "2026 Rice University",
+        "license": "CC BY-NC-SA 4.0",
+        "url": "https://openstax.org/details/books/college-physics-2e",
+        "attribution": "Access for free at openstax.org."
+    }
+}
